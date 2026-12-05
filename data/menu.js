@@ -7,7 +7,7 @@
 // zafiro, esmeralda, vodka, sunset, sunrise, cafe
 
 export const cocteles = [
-  { name: "Zafiro", color: "zafiro", price: "15k", tag: "Ron o gin", description: "Curaçao azul, lychee y limón, con burbuja de Sprite. Fresco y floral." },
+  { name: "Zafira", color: "zafiro", price: "15k", tag: "Ron o gin", description: "Tequila, Curaçao azul, lychee y limón, con burbuja de Sprite. Fresco y floral." },
   { name: "Esmeralda", color: "esmeralda", price: "15k", tag: "Ron", description: "Ron con licor de menta, curaçao azul y limón. Turquesa, dulce y fresco." },
   { name: "Vodka Lagoon", color: "vodka", price: "15k", tag: "Vodka", description: "Vodka, curaçao azul y limón con Sprite. Azul intenso y muy refrescante." },
   { name: "Sunset", color: "sunset", price: "15k", tag: "Ron", description: "Ron, triple sec y jugo de naranja con un fondo de granadina." },
